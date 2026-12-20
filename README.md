@@ -35,8 +35,7 @@
 
 Nivalis turns a Discord channel into a little holiday post office. Members can open a sealed envelope and discover a festive greeting, created just for them, on antique stationery.
 
-Designed for the global Black Python Devs community, Nivalis celebrates the season without assuming that everyone observes the same holidays. Its messages are warm, inclusive and non-religious, written in the collective voice of the community.
-
+Designed for the global Black Python Devs community, Nivalis celebrates the season without assuming that everyone observes the same holidays. 
 Rather than sending direct messages or pinging an entire server, Nivalis can invite members to the shared mailbox in small, scheduled batches. Anyone with access to the mailbox can collect their letter at any time.
 
 <div align="center">
