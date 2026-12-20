@@ -1,6 +1,7 @@
+
 <div align="center">
 
-# Nivalis ❄️
+# Nivalis <img width="1254" height="1254" alt="nivalis_icon" src="https://github.com/user-attachments/assets/7027df8b-2f98-4f9e-b629-0837d0df58fb" />
 
 **A festive Discord bot that brings a little joy to the holiday season — built for the [Black Python Devs](https://blackpythondevs.com) community.**
 
