@@ -182,31 +182,13 @@ If the delegated-operator update is installed, an administrator may also approve
 
 > Never commit `.env`, the bot token, or live SQLite databases to Git. Keep a separate database for each server and campaign, including testing.
 
-### 3. Create and invite the Discord bot
-
-1. Create a new application in the [Discord Developer Portal](https://discord.com/developers/applications).
-2. On the Bot page, obtain the bot token and enable **Server Members Intent**. Message Content Intent and Presence Intent are not needed.
-3. Configure Guild Install with the `bot` and `applications.commands` scopes.
-4. Grant the bot View Channel, Read Message History, Send Messages, Embed Links and Attach Files.
-5. Invite it to a private test server. Nivalis does not require Administrator or Mention Everyone permission.
-6. In Discord, enable Developer Mode under Settings → Advanced. Right-click the server and copy its Server ID into `.env`.
-
-### 4. Configure the holiday channels
-
-| Channel | Purpose |
-|---|---|
-| `#holiday-mailbox` | Permanent envelope and private letter interactions |
-| `#holiday-deliveries` | Small-group delivery notifications with mailbox links |
-
-Members need View Channel and Read Message History to access the mailbox. Give eligible members access to the deliveries channel as well. Both channels can be read-only for ordinary members, provided the bot retains its posting permissions.
-
-### 5. Run Nivalis
+### 3. Run Nivalis
 
 ```bash
 python bot.py
 ```
 
-Run this from the project root, not from inside `holiday/`. Wait for the connection and command-sync confirmation.
+Run this from the project root, not from inside `holiday/`. Wait for the connection confirmation.
 
 In Discord, use:
 
@@ -218,7 +200,7 @@ In Discord, use:
 
 Check the image, the notification link and the behaviour for two different test accounts before starting any campaign.
 
-### 6. Start a holiday campaign
+### 4. Start a holiday campaign
 
 Once the channels, opt-out process and delivery policy have been approved by moderators, use `/holiday start`.
 
@@ -231,7 +213,7 @@ DAILY_DELIVERY_LIMIT=150
 DELIVERY_BATCH_SIZE=25
 ```
 
-For 1,273 eligible members, this would require a minimum of nine delivery days at full capacity. Members who open early, opt out or become ineligible reduce the queue; missed delivery windows or failed sends can reduce actual notifications. Notifications are not a guarantee of receipt.
+For 1,273 eligible members, this would require a minimum of 9 delivery days at full capacity. Members who open early, opt out or become ineligible reduce the queue; missed delivery windows or failed sends can reduce actual notifications. Notifications are not a guarantee of receipt.
 
 The scheduler checks every 30 seconds, using a ten-minute window for each configured time. Missed windows are not replayed. A previously active campaign retains its state on restart; use `/holiday pause` or `/holiday stop` when you need scheduling disabled.
 
@@ -269,8 +251,6 @@ fly logs
 Confirm that only one Machine is running and that the persistent volume is mounted at `/data`. The database path in the Fly configuration should be `/data/holiday.db`.
 
 If moving an existing campaign, preserve its database using a consistent SQLite backup with the bot stopped. Otherwise use a fresh database and publish a new mailbox. Never move a test database into production.
-
-Fly.io hosting may incur charges. Deployment is optional; the bot can be run locally for development. Keep the bot online for as long as members should be able to open envelopes after scheduling ends.
 
 See [Fly.io documentation](https://fly.io/docs/) for deployment and volume management.
 
@@ -404,14 +384,12 @@ Contributions and ideas are welcome! For new features or changes, open an issue 
 
 ## License
 
-The repository licence should be confirmed by the project maintainers before publication. Bundled DejaVu fonts carry their own licence in `holiday/fonts/LICENSE.txt`.
+
 
 ---
 
 <div align="center">
 
 Built with care for the <a href="https://blackpythondevs.com">Black Python Devs</a> community 🐍✨
-
-A little warmth, sent your way. 💌
 
 </div>
