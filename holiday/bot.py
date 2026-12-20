@@ -325,32 +325,54 @@ class HolidayBot(discord.Client):
         @app_commands.check(is_holiday_admin)
         async def test_batch(
             i: discord.Interaction,
+            member1: discord.Member,
             member2: discord.Member = None,
             member3: discord.Member = None,
-            member4: discord.Member = None,
-            member5: discord.Member = None,
         ):
-            await i.response.defer(ephemeral=True, thinking=True)
+            await i.response.defer(
+                ephemeral=True,
+                thinking=True,
+            )
 
-            members = (member1, member2, member3, member4, member5)
-            ids = list(dict.fromkeys(
-                m.id for m in members if m is not None and not m.bot
-            ))
+            members = (
+                member1,
+                member2,
+                member3
+            )
+
+            ids = list(
+                dict.fromkeys(
+                    m.id
+                    for m in members
+                    if m is not None and not m.bot
+                )
+            )
 
             if not ids:
                 await i.followup.send(
                     "Please select at least one valid member.",
-                    ephemeral=True
+                    ephemeral=True,
                 )
                 return
 
-            settings = await asyncio.to_thread(self.store.settings)
+            settings = await asyncio.to_thread(
+                self.store.settings
+            )
+
             _, _, channel, msg = await self.channels(settings)
-            await channel.send(**delivery_payload(ids, msg.jump_url, test=True))
+
+            await channel.send(
+                **delivery_payload(
+                    ids,
+                    msg.jump_url,
+                    test=True,
+                )
+            )
+
             await i.followup.send(
                 f"Test delivery sent to {len(ids)} members. "
                 "The production delivery queue is unchanged.",
-                ephemeral=True
+                ephemeral=True,
             )
 
         async def transition(i, action):
