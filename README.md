@@ -10,7 +10,9 @@
 <p align="center">
   <strong>
     A festive Discord bot that brings a little joy to the holiday
-    season — built for the [Black Python Devs](https://blackpythondevs.com) community.
+    season — built for the
+    <a href="https://blackpythondevs.com">Black Python Devs</a>
+    community.
   </strong>
 </p>
 
