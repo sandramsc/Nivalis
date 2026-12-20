@@ -1,9 +1,19 @@
 
 <div align="center">
 
-# Nivalis <img width="300" height="300" alt="nivalis_icon" src="https://github.com/user-attachments/assets/7027df8b-2f98-4f9e-b629-0837d0df58fb" />
+<h1 align="center">Nivalis</h1>
 
-**A festive Discord bot that brings a little joy to the holiday season — built for the [Black Python Devs](https://blackpythondevs.com) community.**
+<p align="center">
+  <img width="300" height="300" alt="nivalis_icon" src="https://github.com/user-attachments/assets/7027df8b-2f98-4f9e-b629-0837d0df58fb" />
+</p>
+
+<p align="center">
+  <strong>
+    A festive Discord bot that brings a little joy to the holiday
+    season — built for the [Black Python Devs](https://blackpythondevs.com) community.
+  </strong>
+</p>
+
 
 [![Python](https://img.shields.io/badge/Python-3.12%20recommended-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![discord.py](https://img.shields.io/badge/discord.py-2.7.1-5865F2?logo=discord&logoColor=white)](https://discordpy.readthedocs.io/)
