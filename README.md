@@ -31,7 +31,7 @@
 
 ---
 
-## What is Nivalis?
+## Who is Nivalis?
 
 Nivalis turns a Discord channel into a little holiday post office. Members can open a sealed envelope and discover a festive greeting, created just for them, on antique stationery.
 
