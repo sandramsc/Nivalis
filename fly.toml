@@ -1,0 +1,27 @@
+# Replace with your globally unique Fly application name.
+app = "bpd-holiday-post-office"
+primary_region = "ams"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  DATABASE_PATH = "/data/holiday.db"
+  CAMPAIGN_END_DATE = "2027-01-17"
+  DELIVERY_TIMEZONE = "UTC"
+  DELIVERY_TIMES = "12:00,18:00"
+  DAILY_DELIVERY_LIMIT = "50"
+  DELIVERY_BATCH_SIZE = "25"
+  RENDER_CARDS = "true"
+
+[[mounts]]
+  source = "holiday_data"
+  destination = "/data"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory = "512mb"
+
+[[restart]]
+  policy = "always"

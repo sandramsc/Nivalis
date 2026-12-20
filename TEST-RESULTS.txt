@@ -1,0 +1,25 @@
+test_envelope (test_core.LettersAndArt.test_envelope) ... ok
+test_layout_all_combinations (test_core.LettersAndArt.test_layout_all_combinations) ... ok
+test_pool_unique (test_core.LettersAndArt.test_pool_unique) ... ok
+test_render_longest (test_core.LettersAndArt.test_render_longest) ... ok
+test_window (test_core.Schedule.test_window) ... ok
+test_1500_unique_assignments (test_core.Storage.test_1500_unique_assignments) ... ok
+test_concurrent_assignments (test_core.Storage.test_concurrent_assignments) ... ok
+test_concurrent_delivery_slot (test_core.Storage.test_concurrent_delivery_slot) ... ok
+test_disabled_default (test_core.Storage.test_disabled_default) ... ok
+test_exclusions_limits_restart_and_uncertain (test_core.Storage.test_exclusions_limits_restart_and_uncertain) ... ok
+test_guild_isolation (test_core.Storage.test_guild_isolation) ... ok
+test_optout_after_queueing (test_core.Storage.test_optout_after_queueing) ... ok
+test_paused_no_claim (test_core.Storage.test_paused_no_claim) ... ok
+test_commands_permissions (test_discord.DiscordAdapter.test_commands_permissions) ... ok
+test_link_and_mention_allowlist (test_discord.DiscordAdapter.test_link_and_mention_allowlist) ... ok
+test_persistent_button_and_ephemeral_letter (test_discord.DiscordAdapter.test_persistent_button_and_ephemeral_letter) ... ok
+test_scheduler_end_to_end_mocked (test_discord.DiscordAdapter.test_scheduler_end_to_end_mocked) ... ok
+test_scheduler_send_failure_not_retried (test_discord.DiscordAdapter.test_scheduler_send_failure_not_retried) ... Delivery outcome uncertain; batch will not be retried.
+ok
+test_wrong_guild (test_discord.DiscordAdapter.test_wrong_guild) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 3.421s
+
+OK

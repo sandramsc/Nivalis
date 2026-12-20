@@ -1,0 +1,10 @@
+.env*
+.venv/
+.git/
+.github/
+.vscode/
+data/
+*.db*
+**/__pycache__/
+tests/
+assets/
