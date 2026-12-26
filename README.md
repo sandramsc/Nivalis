@@ -396,6 +396,10 @@ Contributions and ideas are welcome! For new features or changes, open an issue 
 
 ## License
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
+---
+
 
 <div align="center">
 
