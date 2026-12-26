@@ -397,9 +397,6 @@ Contributions and ideas are welcome! For new features or changes, open an issue 
 ## License
 
 
-
----
-
 <div align="center">
 
 Built with care for the <a href="https://blackpythondevs.com">Black Python Devs</a> community 🐍✨
